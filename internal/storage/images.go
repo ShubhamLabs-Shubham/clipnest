@@ -55,5 +55,4 @@ func ProcessImage(imgBytes []byte, maxThumbSize int) (int, int, []byte, error) {
 	return width, height, thumbBuf.Bytes(), nil
 }
 
-// Dummy import to bypass unused compilation issues
 var _ = draw.Draw
